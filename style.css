@@ -1,0 +1,36 @@
+body {
+  background-color: gold;
+  text-align: center;
+  color: red;  
+}
+
+label {
+    background-color: cornsilk;
+    font-size: 50px;
+}
+
+select {
+    font-size: 50px;
+}
+
+#heading {
+    color: blue;
+    font-size: 70px;
+}
+
+#heading_2 {
+    color: blue;
+    font-size: 70px;
+}
+
+p {
+    color: rgb(250, 2, 2);
+    font-size: 30px;
+    letter-spacing: 5px;
+}
+
+#image {
+    width: 200px ;
+    height: 200px;
+    border: 10px solid red;
+}
